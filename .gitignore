@@ -1,0 +1,3 @@
+data/
+exports/*.csv
+.DS_Store
